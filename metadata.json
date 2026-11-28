@@ -1,0 +1,6 @@
+{
+  "name": "KasirPro POS",
+  "description": "Aplikasi kasir mobile Android (POS) dengan integrasi Google Apps Script Web App, manajemen shift, stok, laporan keuangan, dan mode offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
